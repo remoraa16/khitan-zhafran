@@ -240,16 +240,10 @@ class="py-24 bg-gradient-to-b from-emerald-900 to-emerald-950">
 
             <p class="leading-8 text-gray-600">
 
-                Perum Mutiara <br>
-
-                Jl. Aur Duri Regency B14 <br>
-
-                Kelurahan Pematang Kapau <br>
-
-                Kulim, Kota Pekanbaru <br>
-
-                Riau 28131
-
+                Jl. Aur Duri Perum Mutiara Aur Duri Regency B14 <br>
+                Kel. Pematang Kapau <br>
+                Kec. Kulim Kodya <br>
+                Pekanbaru - Riau 28131
             </p>
 
 
