@@ -252,18 +252,6 @@ class="py-24 bg-gradient-to-b from-emerald-900 to-emerald-950">
 
             </p>
 
-            <div
-class="mt-10 rounded-3xl overflow-hidden shadow-xl">
-
-<iframe
-src="https://www.google.com/maps?q=Perum+Mutiara+Jl+Aur+Duri+Regency+B14+Kulim+Pekanbaru&output=embed"
-width="100%"
-height="400"
-style="border:0"
-loading="lazy">
-</iframe>
-
-</div>
 
             <a
                 href="https://maps.app.goo.gl/gCRHPmjZUSAKdZcy5"
