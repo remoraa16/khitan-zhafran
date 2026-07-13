@@ -34,7 +34,7 @@ class="relative min-h-screen flex items-center justify-center overflow-hidden">
 
         <h2 class="title text-4xl md:text-6xl text-yellow-300 mt-3">
 
-            Raditya Athalla
+            Raditya Athalla BK
 
         </h2>
 
@@ -54,7 +54,7 @@ class="relative min-h-screen flex items-center justify-center overflow-hidden">
 
             <br>
 
-            <strong>Bapak Eri Juwanda Rudi BK</strong>
+            <strong>Bapak Eri Juanda Rudi BK</strong>
 
         </p>
 

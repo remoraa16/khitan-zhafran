@@ -1,4 +1,4 @@
-import photo from "../image/zhafran.jpeg";
+import photo from "../image/zhafran3.jpeg";
 
 export default function about(){
 
@@ -57,7 +57,7 @@ Khitanan putra kami.
 class="text-4xl font-bold mt-10"
 >
 
-Zhafran Raditya Athalla
+Zhafran Raditya Athalla BK
 
 </h3>
 

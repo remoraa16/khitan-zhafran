@@ -13,7 +13,6 @@ import footer from "../components/footer";
 import cover from "../components/cover";
 import musicButton from "../components/musicButton";
 import islamic from "../components/islamic";
-import gift from "../components/gift";
 import guestbook from "../components/guestbook";
 
 import AOS from "aos";
@@ -29,7 +28,6 @@ ${islamic()}
 ${countdown()}
 ${event()}
 ${gallery()}
-${gift()}
 ${guestbook()}
 ${footer()}
 ${musicButton()}
@@ -164,28 +162,6 @@ if (guest) {
 
 }
 
-const copyBtn = document.getElementById("copyRekening");
-
-if (copyBtn) {
-
-    copyBtn.addEventListener("click", () => {
-
-        const rekening =
-            document.getElementById("rekening").textContent;
-
-        navigator.clipboard.writeText(rekening);
-
-        copyBtn.innerHTML = "✅ Nomor Rekening Disalin";
-
-        setTimeout(() => {
-
-            copyBtn.innerHTML = "📋 Copy Nomor Rekening";
-
-        }, 2000);
-
-    });
-
-}
 
 // ======================
 // GUEST BOOK

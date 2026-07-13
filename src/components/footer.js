@@ -20,7 +20,7 @@ export default function footer() {
         </p>
 
         <p class="mt-10 text-sm text-gray-500">
-            © 2026 Walimatul Khitan Zhafran Raditya Athalla
+            © 2026 Walimatul Khitan Zhafran Raditya Athalla BK
         </p>
 
     </div>

@@ -1,5 +1,7 @@
 import foto1 from "../image/zhafran.jpeg";
 import foto2 from "../image/zhafran2.jpeg";
+import foto3 from "../image/zhafran3.jpeg";
+import foto4 from "../image/zhafran4.jpeg";
 
 export default function gallery() {
     return `
@@ -34,6 +36,16 @@ class="py-24 bg-emerald-950">
             src="${foto2}"
             class="gallery-image rounded-3xl shadow-xl cursor-pointer hover:scale-105 duration-300 object-cover w-full h-[500px]"
             alt="Gallery 2">
+
+        <img
+            src="${foto3}"
+            class="gallery-image rounded-3xl shadow-xl cursor-pointer hover:scale-105 duration-300 object-cover w-full h-[500px]"
+            alt="Gallery 3">
+
+        <img
+            src="${foto4}"
+            class="gallery-image rounded-3xl shadow-xl cursor-pointer hover:scale-105 duration-300 object-cover w-full h-[500px]"
+            alt="Gallery 4">
 
     </div>
 

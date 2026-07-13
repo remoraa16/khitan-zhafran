@@ -1,4 +1,4 @@
-import foto from "../image/zhafran2.jpeg";
+import foto from "../image/zhafran3.jpeg";
 
 export default function cover() {
     return `
@@ -23,7 +23,7 @@ Zhafran
 </h1>
 
 <h2 class="text-3xl text-yellow-300 mt-3">
-Raditya Athalla
+Raditya Athalla BK
 </h2>
 
 <p class="text-gray-200 mt-8">
